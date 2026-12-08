@@ -1,17 +1,17 @@
 <h1 align="center">Olá, eu sou o Lucas Raota 👋</h1>
-<h3 align="center">Desenvolvedor Front-end apaixonado por criar sites bonitos e funcionais</h3>
+<h3 align="center">Estudante de desenvolvimento web, aprendendo um pouco mais a cada dia</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=HTML+%7C+CSS+%7C+JavaScript;Sempre+aprendendo+algo+novo;Bem-vindo+ao+meu+GitHub!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=Aprendendo+HTML+%7C+CSS+%7C+JavaScript;Sempre+aprendendo+algo+novo;Bem-vindo+ao+meu+GitHub!" />
 </p>
 
 ## 🧑‍💻 Sobre mim
-- 🌱 Estudando e evoluindo todo dia em desenvolvimento web
-- 💡 Gosto de transformar ideias em interfaces na tela
-- 🤖 Programo com a ajuda do Claude, meu parceiro de código
-- 📫 Fale comigo pelo GitHub
+- 🌱 Estou começando no desenvolvimento web e uso este GitHub para guardar meus estudos e projetos
+- 🔧 Tenho experiência com montagem de computadores, hardware e suporte técnico
+- 🤖 Estudo com a ajuda do Claude, meu parceiro de código
+- 📫 Fale comigo pelo GitHub ou pelo LinkedIn
 
-## 🛠️ Tecnologias
+## 📚 Estou aprendendo
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js" height="60" />
   &nbsp;
