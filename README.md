@@ -19,7 +19,3 @@
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
-## 📊 Estatísticas
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LucasHenriqueFerrazRaota&show_icons=true&theme=tokyonight&locale=pt-br" />
-</p>
